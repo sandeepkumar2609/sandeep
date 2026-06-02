@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>ABC Academy</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+    </nav>
+</header>
+
+<div class="container">
+
+<h1>Courses Offered</h1>
+
+<ul>
+    <li>Class 6-8 Foundation</li>
+    <li>Class 9-10 Board Preparation</li>
+    <li>Class 11-12 Science</li>
+    <li>JEE Foundation</li>
+</ul>
+
+</div>
+
+<footer>
+    © 2026 ABC Academy
+</footer>
+
+</body>
+</html>

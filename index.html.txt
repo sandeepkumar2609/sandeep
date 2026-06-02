@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>ABC Academy</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+    </nav>
+</header>
+
+<div class="container">
+    <img src="images/banner.jpg" class="hero">
+
+    <h1>Welcome to ABC Academy</h1>
+
+    <p>
+        We provide quality education and help students
+        achieve their academic goals.
+    </p>
+</div>
+
+<footer>
+    © 2026 ABC Academy
+</footer>
+
+</body>
+</html>
